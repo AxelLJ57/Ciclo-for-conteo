@@ -7,8 +7,8 @@ public class Conteo_Numeros {
         limite = sc.nextInt();
         System.out.println("De cuanto en cuanto quiere contar");
         num = sc.nextInt();
-        for (){
-
+        for(int i=0; i<=limite; i+=num ){
+            System.out.println(i);
         }
     }
 }
